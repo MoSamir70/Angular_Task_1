@@ -97,7 +97,7 @@ This project demonstrates:
 
 ## Screenshot
 
-Add a screenshot of the application here.
+![Student Management System](screenshots/student-management.png)
 
 
 
